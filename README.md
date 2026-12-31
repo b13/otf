@@ -104,9 +104,9 @@ already implements some required methods.
 
 ## Credits
 
-This extension was created by Oliver Bartsch in 2021 for [b13 GmbH, Stuttgart](https://b13.com).
+This extension was created by Oliver Bartsch in 2021 for [b13 GmbH, Stuttgart](https://b13.com/?utm_source=readme&utm_medium=referral&utm_campaign=otf).
 
-[Find more TYPO3 extensions we have developed](https://b13.com/useful-typo3-extensions-from-b13-to-you)
+[Find more TYPO3 extensions we have developed](https://b13.com/typo3-extensions?utm_source=readme&utm_medium=referral&utm_campaign=otf)
 that help us deliver value in client projects. As part of the way we work,
 we focus on testing and best practices to ensure long-term performance,
 reliability, and results in all our code.
